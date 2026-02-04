@@ -1,0 +1,12 @@
+# Node
+node_modules/
+
+# Env
+.env
+
+# Logs
+logs
+*.log
+
+# Editor
+.vscode/
